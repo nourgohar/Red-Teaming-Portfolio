@@ -1,0 +1,15 @@
+# Safe defaults. No active tools or external integrations are enabled.
+application:
+  name: RedTeam-Agent
+  version: 1.0.0
+  environment: development
+
+execution:
+  dry_run: true
+  require_authorized_targets: true
+  allow_external_network: false
+  enable_security_tools: false
+
+logging:
+  level: INFO
+  redact_secrets: true

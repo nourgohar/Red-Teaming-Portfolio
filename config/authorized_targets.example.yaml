@@ -1,0 +1,3 @@
+# Add only explicitly authorized assets, with written approval and scope.
+# Empty by default: no targets are authorized.
+authorized_targets: []

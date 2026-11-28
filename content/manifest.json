@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "courseId": "nour-gohar-red-team-field-school",
+  "courseVersion": "1.0.0",
+  "brand": {"name":"NOUR GOHAR","subtitle":"RED TEAM FIELD SCHOOL"},
+  "canonicalLibrary": "web/src/content/course.ts",
+  "moduleIds": ["M0","M1","M2","M3","M4","M5","M6","M7","M8","M9","M10","M11"],
+  "lessons": [
+    {"id":"lesson-day-01","day":1,"module":"M0"},{"id":"lesson-day-02","day":2,"module":"M1"},
+    {"id":"lesson-day-03","day":3,"module":"M2"},{"id":"lesson-day-04","day":4,"module":"M3"},
+    {"id":"lesson-day-05","day":5,"module":"M4"},{"id":"lesson-day-06","day":6,"module":"M5"},
+    {"id":"lesson-day-07","day":7,"module":"M5"},{"id":"lesson-day-08","day":8,"module":"M6"},
+    {"id":"lesson-day-09","day":9,"module":"M7"},{"id":"lesson-day-10","day":10,"module":"M8"},
+    {"id":"lesson-day-11","day":11,"module":"M9","optional":true},{"id":"lesson-day-12","day":12,"module":"M11"},
+    {"id":"lesson-day-13","day":13,"module":"M8"},{"id":"lesson-day-14","day":14,"module":"M10/M11"}
+  ],
+  "tracks": {"interviewSprint":{"days":14,"lessonIds":["lesson-day-01","lesson-day-02","lesson-day-03","lesson-day-04","lesson-day-05","lesson-day-06","lesson-day-07","lesson-day-08","lesson-day-09","lesson-day-10","lesson-day-11","lesson-day-12","lesson-day-13","lesson-day-14"]},"90DayJourney":{"days":90,"first14Reuse":"interviewSprint.lessonIds","remainingDays":"canonical module extension assignments in dayPlans"}},
+  "privacy": {"storage":"IndexedDB","telemetry":false,"externalApi":false,"cloudSync":false}
+}
