@@ -2,7 +2,7 @@
 
 **A local-first learning platform for practical, evidence-led Red Team development.**
 
-NOUR GOHAR | RED TEAM FIELD SCHOOL is an interactive course platform for learners preparing for Junior and Mid-Level Red Team Operator responsibilities. It combines interview preparation with a longer learning journey, structured lessons, synthetic lab evidence, self-assessment, and locally stored learner work.
+Nour Gohar — Red Team Practice Lab is an interactive course platform for learners preparing for Junior and Mid-Level Red Team Operator responsibilities. It combines interview preparation with a longer learning journey, structured lessons, synthetic lab evidence, self-assessment, and locally stored learner work.
 
 The repository name `RedTeam-Agent` reflects an earlier foundation phase. The current product is an educational platform, not an autonomous offensive agent.
 
