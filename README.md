@@ -1,4 +1,4 @@
-# NOUR GOHAR — RED TEAM FIELD SCHOOL
+# Nour Gohar — Red Team Practice Lab
 
 **A local-first learning platform for practical, evidence-led Red Team development.**
 
